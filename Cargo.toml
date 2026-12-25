@@ -2,7 +2,7 @@
 name = "sdl-keybridge"
 version = "0.3.2"
 edition = "2021"
-rust-version = "1.70"
+rust-version = "1.86"
 authors = ["Le-Syl21 <sylvain.gargasson@gmail.com>"]
 license = "MIT OR Apache-2.0"
 description = "Universal Rosetta Stone for SDL keyboards: scancode ↔ keycode ↔ localized glyph across layouts and platforms."
